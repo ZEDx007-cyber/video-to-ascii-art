@@ -4,6 +4,12 @@ This project converts `video.mp4` into moving ASCII art and plays it in the
 VS Code terminal. You do not need an ASCII file first — the Python script
 creates the ASCII art from your MP4.
 
+![ASCII art preview](preview.png)
+
+A sample result is included as `ascii_output.mp4`. The source clip
+is not in this repository — add your own `video.mp4` beside the
+script (it is git-ignored, so your clip stays on your computer).
+
 ## Run it in VS Code on Windows
 
 1. Unzip the project and keep these files together in one folder:
@@ -67,3 +73,7 @@ py ascii_video.py --mode both
 - Terminal playback has no sound.
 - To use another clip later, replace `video.mp4` or pass the new file name.
 - If `py` is not recognised, try `python` instead of `py` in every command.
+
+## Licence
+
+MIT — use it, change it, and build on it. See [LICENSE](LICENSE).

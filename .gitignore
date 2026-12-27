@@ -1,0 +1,14 @@
+# Temporary silent render created before audio is copied across
+ascii_output_silent.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

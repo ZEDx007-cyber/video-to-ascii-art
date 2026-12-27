@@ -1,3 +1,6 @@
+# Your own source clip stays local - add your own video.mp4, it is not committed
+video.mp4
+
 # Temporary silent render created before audio is copied across
 ascii_output_silent.mp4
 
